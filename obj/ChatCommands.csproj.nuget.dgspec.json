@@ -1,0 +1,83 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/toshamara/Downloads/ChatCommands/ChatCommands.csproj": {}
+  },
+  "projects": {
+    "/home/toshamara/Downloads/ChatCommands/ChatCommands.csproj": {
+      "version": "1.13.0",
+      "restore": {
+        "projectUniqueName": "/home/toshamara/Downloads/ChatCommands/ChatCommands.csproj",
+        "projectName": "ChatCommands",
+        "projectPath": "/home/toshamara/Downloads/ChatCommands/ChatCommands.csproj",
+        "packagesPath": "/home/toshamara/.nuget/packages/",
+        "outputPath": "/home/toshamara/Downloads/ChatCommands/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/toshamara/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.100"
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "Pathoschild.Stardew.ModBuildConfig": {
+              "target": "Package",
+              "version": "[4.*, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/10.0.108/RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

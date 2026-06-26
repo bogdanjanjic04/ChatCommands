@@ -1,0 +1,8 @@
+/home/toshamara/Downloads/ChatCommands/bin/Debug/net6.0/ChatCommands.deps.json
+/home/toshamara/Downloads/ChatCommands/bin/Debug/net6.0/ChatCommands.dll
+/home/toshamara/Downloads/ChatCommands/obj/Debug/net6.0/ChatCommands.csproj.AssemblyReference.cache
+/home/toshamara/Downloads/ChatCommands/obj/Debug/net6.0/ChatCommands.GeneratedMSBuildEditorConfig.editorconfig
+/home/toshamara/Downloads/ChatCommands/obj/Debug/net6.0/ChatCommands.AssemblyInfoInputs.cache
+/home/toshamara/Downloads/ChatCommands/obj/Debug/net6.0/ChatCommands.AssemblyInfo.cs
+/home/toshamara/Downloads/ChatCommands/obj/Debug/net6.0/ChatCommands.csproj.CoreCompileInputs.cache
+/home/toshamara/Downloads/ChatCommands/obj/Debug/net6.0/ChatCommands.dll

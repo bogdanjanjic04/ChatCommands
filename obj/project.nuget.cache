@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "+Dh8nJYnQNA=",
+  "success": true,
+  "projectFilePath": "/home/toshamara/Downloads/ChatCommands/ChatCommands.csproj",
+  "expectedPackageFiles": [
+    "/home/toshamara/.nuget/packages/pathoschild.stardew.modbuildconfig/4.4.0/pathoschild.stardew.modbuildconfig.4.4.0.nupkg.sha512",
+    "/home/toshamara/.nuget/packages/microsoft.netcore.app.ref/6.0.36/microsoft.netcore.app.ref.6.0.36.nupkg.sha512",
+    "/home/toshamara/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.36/microsoft.aspnetcore.app.ref.6.0.36.nupkg.sha512"
+  ],
+  "logs": []
+}

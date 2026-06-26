@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v6.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v6.0": {
+      "ChatCommands/1.13.0": {
+        "runtime": {
+          "ChatCommands.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ChatCommands/1.13.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
