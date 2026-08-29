@@ -2,8 +2,6 @@
 
 Lets you run any SMAPI console command directly from the in-game chat box.
 
-See the [NexusMods page (Nexus #2092)](http://www.nexusmods.com/stardewvalley/mods/2092) for screenshots and a download of the pre-built mod.
-
 **Requires:** Stardew Valley 1.6+ · SMAPI 4.0.0+
 
 ---
